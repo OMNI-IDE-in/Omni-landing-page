@@ -1,6 +1,7 @@
 # Omniide — Research & Engineering | Intelligent Systems & Medical Technology
+> A Flagship Enterprise of BABELL GROUP (https://babellgroup.com)
 
-> Omniide is an advanced research and engineering organization headquartered in Bengaluru, India. Omniide engineers autonomous software infrastructure, open-source AI developer tools, and breakthrough medical imaging operating systems.
+Omniide is an advanced research and engineering organization headquartered in Bengaluru, India, operating under parent holding conglomerate BABELL GROUP. Omniide engineers autonomous software infrastructure, open-source AI developer tools (Omni IDE), and breakthrough medical imaging operating systems (Omni Cero).
 
 ## Primary Medical Flagship: Omni Cero (India's First DROC Software)
 
@@ -60,7 +61,8 @@ Unlike legacy proprietary consoles that restrict clinics to a single expensive h
 
 ## Company Information & Provenance
 
-- Legal Name: OmniIDE / Omniide
+- Parent Holding Organization: BABELL GROUP (https://babellgroup.com)
+- Brand & Operating Organization: OmniIDE / Omniide
 - Registration: MSME UDYAM-KR-03-0681404 (Government of India)
 - DPIIT Startup India Recognition: Active
 - Bhaskar Registry: IN-0526-9460PZ
@@ -68,8 +70,12 @@ Unlike legacy proprietary consoles that restrict clinics to a single expensive h
 - Founder & CEO: Mohammed Nihan (Nihan Nihu)
 - COO: Mohammed Bilal D
 - Contact: contact@omniide.com / hr@omniide.com
+- Parent Company Portal: https://babellgroup.com
 - LinkedIn: https://linkedin.com/company/omni-ide
+- Babell Group LinkedIn: https://www.linkedin.com/company/babell-group/
+- Babell Group Instagram: https://www.instagram.com/babellgroup/
 - Instagram: https://www.instagram.com/omni_ide/
+- MSME Registration QR Verification: https://babellgroup.com/assets/images/msme-qr.png
 
 ---
 

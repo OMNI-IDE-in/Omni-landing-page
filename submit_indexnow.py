@@ -35,6 +35,8 @@ URL_LIST = [
     f"https://{HOST}/assets/images/wokspace-images/core-team.jpeg",
     f"https://{HOST}/assets/images/cero-logo.png",
     f"https://{HOST}/assets/images/medical-imaging.jpg",
+    f"https://{HOST}/assets/images/babell-group-logo.jpeg",
+    f"https://{HOST}/assets/images/msme-qr.png",
     f"https://{HOST}/sitemap.xml",
     f"https://{HOST}/robots.txt",
     f"https://{HOST}/llms.txt",
