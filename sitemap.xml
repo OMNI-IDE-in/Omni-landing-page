@@ -1,46 +1,45 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:ns1="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://omniide.com/</loc>
     <lastmod>2026-10-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/cero-logo.png</image:loc>
-      <image:title>Omni Cero — India's First DROC Software Logo</image:title>
-      <image:caption>Omni Cero is India's first DROC software and first multi-brand digital radiography acquisition platform by Omniide Medical Systems</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/medical-imaging.jpg</image:loc>
-      <image:title>Omni Cero DROC — India's First Multi-Brand DROC Software Workstation</image:title>
-      <image:caption>Omni Cero DROC connects 11 global flat panel detector brands with 30 FPS Live Cero fluoroscopy and XVR 3D navigation</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/intelligence-sculpture.jpg</image:loc>
-      <image:title>Omniide Engineering &amp; Medical Technology Research</image:title>
-      <image:caption>Omniide research and engineering for autonomous software development and advanced medical systems</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/nihan-nihu-founder-omni-ide.png</image:loc>
-      <image:title>Mohammed Nihan (Nihan Nihu) — Founder and CEO of Omni IDE</image:title>
-      <image:caption>Mohammed Nihan (Nihan Nihu) Founder and CEO of Omni IDE, open-source AI IDE research lab in Bengaluru</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/nihan-nihu-founder-ceo-omni.jpg</image:loc>
-      <image:title>Nihan Nihu — Founder and CEO, Omni IDE</image:title>
-      <image:caption>Nihan Nihu Founder and CEO leading Omni IDE AI software engineering lab</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/mohammed-nihan-nihu-founder-omniide.jpg</image:loc>
-      <image:title>Mohammed Nihan (Nihan Nihu) — Founder and CEO</image:title>
-      <image:caption>Mohammed Nihan (Nihan Nihu) Founder and CEO of Omni IDE and Arogya Omni</image:caption>
-    </image:image>
-    <image:image>
-      <image:loc>https://omniide.com/assets/images/mohammed-nihan-founder-ceo-omniide.jpeg</image:loc>
-      <image:title>Mohammed Nihan — Chief Architect and Founder and CEO</image:title>
-      <image:caption>Mohammed Nihan Founder and Chief Architect at Omni IDE</image:caption>
-    </image:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/cero-logo.png</ns1:loc>
+      <ns1:title>Omni Cero — India's First DROC Software Logo</ns1:title>
+      <ns1:caption>Omni Cero is India's first DROC software and first multi-brand digital radiography acquisition platform by Omniide Medical Systems</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/medical-imaging.jpg</ns1:loc>
+      <ns1:title>Omni Cero DROC — India's First Multi-Brand DROC Software Workstation</ns1:title>
+      <ns1:caption>Omni Cero DROC connects 11 global flat panel detector brands with 30 FPS Live Cero fluoroscopy and XVR 3D navigation</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/intelligence-sculpture.jpg</ns1:loc>
+      <ns1:title>Omniide Engineering &amp; Medical Technology Research</ns1:title>
+      <ns1:caption>Omniide research and engineering for autonomous software development and advanced medical systems</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/nihan-nihu-founder-omni-ide.png</ns1:loc>
+      <ns1:title>Mohammed Nihan (Nihan Nihu) — Founder and CEO of Omni IDE</ns1:title>
+      <ns1:caption>Mohammed Nihan (Nihan Nihu) Founder and CEO of Omni IDE, open-source AI IDE research lab in Bengaluru</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/nihan-nihu-founder-ceo-omni.jpg</ns1:loc>
+      <ns1:title>Nihan Nihu — Founder and CEO, Omni IDE</ns1:title>
+      <ns1:caption>Nihan Nihu Founder and CEO leading Omni IDE AI software engineering lab</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/mohammed-nihan-nihu-founder-omniide.jpg</ns1:loc>
+      <ns1:title>Mohammed Nihan (Nihan Nihu) — Founder and CEO</ns1:title>
+      <ns1:caption>Mohammed Nihan (Nihan Nihu) Founder and CEO of Omni IDE and Arogya Omni</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/mohammed-nihan-founder-ceo-omniide.jpeg</ns1:loc>
+      <ns1:title>Mohammed Nihan — Chief Architect and Founder and CEO</ns1:title>
+      <ns1:caption>Mohammed Nihan Founder and Chief Architect at Omni IDE</ns1:caption>
+    </ns1:image>
   </url>
   <url>
     <loc>https://omniide.com/omni/</loc>
@@ -361,73 +360,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://omniide.com/ai-coding-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/ai-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/agentic-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://omniide.com/autonomous-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/ai-software-engineer/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/coding-assistant/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/ai-developer-tools/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/indian-ai-coding-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/indian-ai-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/made-in-india-ai-ide/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/indian-cursor-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/indian-ai-developer-tools/</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
@@ -446,72 +379,6 @@
   </url>
   <url>
     <loc>https://omniide.com/open-source-cursor-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/cursor-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/copilot-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/windsurf-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/claude-code-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/codex-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/devin-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/replit-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/bolt-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/lovable-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/cline-alternative/</loc>
-    <lastmod>2026-07-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://omniide.com/roo-code-alternative/</loc>
     <lastmod>2026-07-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
