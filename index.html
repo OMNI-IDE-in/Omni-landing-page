@@ -939,140 +939,6 @@
             contain-intrinsic-size: 1px 750px;
         }
 
-        /* ── BABELL GROUP Brand Transition Curtain (SEO-Safe, Split-Panel Reveal) ── */
-        .babell-curtain {
-            position: fixed;
-            inset: 0;
-            z-index: 9999;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 24px;
-            pointer-events: auto;
-        }
-        .babell-curtain.is-hidden {
-            display: none;
-        }
-        .babell-curtain__panel {
-            position: absolute;
-            left: 0;
-            right: 0;
-            height: 50.5%;
-            background: #090d14;
-            transition: transform 0.65s cubic-bezier(0.76, 0, 0.24, 1);
-            z-index: 1;
-        }
-        .babell-curtain__panel--top {
-            top: 0;
-            border-bottom: 1px solid rgba(201, 169, 110, 0.16);
-        }
-        .babell-curtain__panel--bottom {
-            bottom: 0;
-        }
-        .babell-curtain.is-closing .babell-curtain__panel--top {
-            transform: translateY(-102%);
-        }
-        .babell-curtain.is-closing .babell-curtain__panel--bottom {
-            transform: translateY(102%);
-        }
-        .babell-curtain.is-closing .babell-curtain__inner {
-            opacity: 0;
-            transform: scale(0.97);
-        }
-        .babell-curtain__inner {
-            position: relative;
-            z-index: 2;
-            max-width: 560px;
-            width: 100%;
-            text-align: center;
-            padding: 36px 28px;
-            border: 1px solid rgba(201, 169, 110, 0.28);
-            background: rgba(14, 18, 26, 0.92);
-            border-radius: 6px;
-            box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65);
-            transition: opacity 0.3s ease, transform 0.3s ease;
-        }
-        .babell-curtain__emblem {
-            width: 54px;
-            height: 54px;
-            object-fit: contain;
-            margin: 0 auto 14px;
-            display: block;
-        }
-        .babell-curtain__eyebrow {
-            font-size: 11px;
-            letter-spacing: 0.26em;
-            text-transform: uppercase;
-            color: #c9a96e;
-            font-weight: 600;
-            margin-bottom: 10px;
-        }
-        .babell-curtain__title {
-            font-family: var(--font-display, Georgia, serif);
-            font-size: clamp(1.75rem, 4vw, 2.5rem);
-            font-weight: 400;
-            line-height: 1.15;
-            color: #f5f5f3;
-            margin: 0 0 12px;
-        }
-        .babell-curtain__rule {
-            width: 56px;
-            height: 1px;
-            background: rgba(201, 169, 110, 0.65);
-            margin: 0 auto 16px;
-        }
-        .babell-curtain__desc {
-            font-size: 0.95rem;
-            line-height: 1.65;
-            color: #b8b5ad;
-            margin: 0 0 24px;
-        }
-        .babell-curtain__actions {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-            justify-content: center;
-        }
-        .babell-curtain__cta {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 12px 22px;
-            background: #c9a96e;
-            color: #090d14;
-            font-size: 12px;
-            font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            text-decoration: none;
-            border-radius: 3px;
-            transition: background 0.2s ease, transform 0.2s ease;
-        }
-        .babell-curtain__cta:hover {
-            background: #dcc08a;
-            transform: translateY(-1px);
-        }
-        .babell-curtain__stay {
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            padding: 12px 20px;
-            background: transparent;
-            color: #e4e4e7;
-            border: 1px solid rgba(255, 255, 255, 0.22);
-            font-size: 12px;
-            font-weight: 500;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            border-radius: 3px;
-            cursor: pointer;
-            transition: border-color 0.2s ease, color 0.2s ease;
-        }
-        .babell-curtain__stay:hover {
-            border-color: #c9a96e;
-            color: #c9a96e;
-        }
-
         @media (prefers-reduced-motion: reduce) {
             html { scroll-behavior: auto !important; }
             .sculpture-light-pulse {
@@ -3431,7 +3297,7 @@
             }
         }
 
-        /* ── BABELL GROUP Brand Transition Curtain (SEO-Safe, Split-Panel Reveal) ── */
+        /* ── BABELL GROUP Brand Transition Curtain (SEO-Safe, Mobile-First, Split-Panel) ── */
         .babell-curtain {
             position: fixed;
             inset: 0;
@@ -3439,14 +3305,15 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            padding: 24px;
+            padding: 16px;
+            overflow-y: auto;
             pointer-events: auto;
         }
         .babell-curtain.is-hidden {
             display: none;
         }
         .babell-curtain__panel {
-            position: absolute;
+            position: fixed;
             left: 0;
             right: 0;
             height: 50.5%;
@@ -3476,24 +3343,68 @@
             z-index: 2;
             max-width: 560px;
             width: 100%;
+            max-height: calc(100dvh - 32px);
+            overflow-y: auto;
             text-align: center;
-            padding: 36px 28px;
+            padding: 32px 24px;
             border: 1px solid rgba(201, 169, 110, 0.28);
-            background: rgba(14, 18, 26, 0.92);
-            border-radius: 6px;
+            background: rgba(14, 18, 26, 0.94);
+            border-radius: 8px;
             box-shadow: 0 30px 90px rgba(0, 0, 0, 0.65);
+            box-sizing: border-box;
             transition: opacity 0.3s ease, transform 0.3s ease;
         }
-        .babell-curtain__emblem {
-            width: 54px;
-            height: 54px;
+        .babell-curtain__logos {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            margin: 0 auto 18px;
+        }
+        .babell-curtain__logo-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+        .babell-curtain__logo-box {
+            width: 56px;
+            height: 56px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 6px;
+            box-sizing: border-box;
+            border: 1px solid rgba(255, 255, 255, 0.16);
+            background: #ffffff;
+        }
+        .babell-curtain__logo-box--dark {
+            background: #000000;
+            border-color: rgba(201, 169, 110, 0.5);
+        }
+        .babell-curtain__logo-box img {
+            width: 100%;
+            height: 100%;
             object-fit: contain;
-            margin: 0 auto 14px;
             display: block;
+        }
+        .babell-curtain__logo-label {
+            font-size: 9px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: #9ca3af;
+            font-weight: 600;
+        }
+        .babell-curtain__arrow {
+            font-size: 20px;
+            color: #c9a96e;
+            font-weight: 600;
+            margin-bottom: 16px;
         }
         .babell-curtain__eyebrow {
             font-size: 11px;
-            letter-spacing: 0.26em;
+            letter-spacing: 0.24em;
             text-transform: uppercase;
             color: #c9a96e;
             font-weight: 600;
@@ -3501,7 +3412,7 @@
         }
         .babell-curtain__title {
             font-family: var(--font-display, Georgia, serif);
-            font-size: clamp(1.75rem, 4vw, 2.5rem);
+            font-size: clamp(1.45rem, 4.8vw, 2.4rem);
             font-weight: 400;
             line-height: 1.15;
             color: #f5f5f3;
@@ -3511,33 +3422,34 @@
             width: 56px;
             height: 1px;
             background: rgba(201, 169, 110, 0.65);
-            margin: 0 auto 16px;
+            margin: 0 auto 14px;
         }
         .babell-curtain__desc {
-            font-size: 0.95rem;
-            line-height: 1.65;
+            font-size: 0.92rem;
+            line-height: 1.6;
             color: #b8b5ad;
-            margin: 0 0 24px;
+            margin: 0 0 22px;
         }
         .babell-curtain__actions {
             display: flex;
             flex-wrap: wrap;
-            gap: 12px;
+            gap: 10px;
             justify-content: center;
         }
         .babell-curtain__cta {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 12px 22px;
+            padding: 13px 20px;
             background: #c9a96e;
             color: #090d14;
             font-size: 12px;
             font-weight: 700;
-            letter-spacing: 0.12em;
+            letter-spacing: 0.1em;
             text-transform: uppercase;
             text-decoration: none;
-            border-radius: 3px;
+            border-radius: 4px;
+            box-sizing: border-box;
             transition: background 0.2s ease, transform 0.2s ease;
         }
         .babell-curtain__cta:hover {
@@ -3548,21 +3460,52 @@
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            padding: 12px 20px;
+            padding: 13px 18px;
             background: transparent;
             color: #e4e4e7;
             border: 1px solid rgba(255, 255, 255, 0.22);
             font-size: 12px;
             font-weight: 500;
-            letter-spacing: 0.1em;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
-            border-radius: 3px;
+            border-radius: 4px;
             cursor: pointer;
+            box-sizing: border-box;
             transition: border-color 0.2s ease, color 0.2s ease;
         }
         .babell-curtain__stay:hover {
             border-color: #c9a96e;
             color: #c9a96e;
+        }
+        @media (max-width: 600px) {
+            .babell-curtain {
+                padding: 12px;
+            }
+            .babell-curtain__inner {
+                padding: 22px 16px;
+                max-height: calc(100dvh - 24px);
+            }
+            .babell-curtain__logo-box {
+                width: 46px;
+                height: 46px;
+            }
+            .babell-curtain__eyebrow {
+                font-size: 10px;
+                letter-spacing: 0.18em;
+            }
+            .babell-curtain__desc {
+                font-size: 0.85rem;
+                margin-bottom: 18px;
+            }
+            .babell-curtain__actions {
+                flex-direction: column;
+            }
+            .babell-curtain__cta,
+            .babell-curtain__stay {
+                width: 100%;
+                font-size: 11px;
+                padding: 12px 14px;
+            }
         }
 
         @media (prefers-reduced-motion: reduce) {
@@ -3581,8 +3524,22 @@
         <div class="babell-curtain__panel babell-curtain__panel--top"></div>
         <div class="babell-curtain__panel babell-curtain__panel--bottom"></div>
         <div class="babell-curtain__inner">
-            <img src="assets/images/babell-emblem.png" alt="BABELL GROUP Official Emblem" width="54" height="54" class="babell-curtain__emblem" decoding="sync">
-            <div class="babell-curtain__eyebrow">Omniide &nbsp;→&nbsp; BABELL GROUP</div>
+            <div class="babell-curtain__logos" aria-label="Omniide transitioning to BABELL GROUP">
+                <div class="babell-curtain__logo-item">
+                    <div class="babell-curtain__logo-box">
+                        <img src="assets/images/logo.jpg" alt="Omniide Logo" width="44" height="44" decoding="sync">
+                    </div>
+                    <span class="babell-curtain__logo-label">Omniide</span>
+                </div>
+                <span class="babell-curtain__arrow" aria-hidden="true">→</span>
+                <div class="babell-curtain__logo-item">
+                    <div class="babell-curtain__logo-box babell-curtain__logo-box--dark">
+                        <img src="assets/images/babell-emblem.png" alt="BABELL GROUP Logo" width="44" height="44" decoding="sync">
+                    </div>
+                    <span class="babell-curtain__logo-label" style="color: #c9a96e;">Babell Group</span>
+                </div>
+            </div>
+            <div class="babell-curtain__eyebrow">Official Brand Evolution</div>
             <h2 class="babell-curtain__title">Omniide is now BABELL GROUP.</h2>
             <div class="babell-curtain__rule"></div>
             <p class="babell-curtain__desc">Our surgical robotics (<strong>Surgynex</strong>), medical imaging systems (<strong>Omni Cero</strong>), and deep-tech divisions have unified under our parent conglomerate headquarters.</p>
