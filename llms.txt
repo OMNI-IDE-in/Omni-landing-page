@@ -1,90 +1,36 @@
-# Omniide — Research & Engineering | Intelligent Systems & Medical Technology
+# Omniide — Research & Engineering | MedTech Robotics & Medical Systems
 > A Flagship Enterprise of BABELL GROUP (https://babellgroup.com)
 
-Omniide is an advanced research and engineering organization headquartered in Bengaluru, India, operating under parent holding conglomerate BABELL GROUP. Omniide engineers autonomous software infrastructure, open-source AI developer tools (Omni IDE), and breakthrough medical imaging operating systems (Omni Cero).
+Omniide (https://omniide.com) is an advanced research and engineering organization headquartered in Bengaluru, India, operating under parent holding conglomerate BABELL GROUP (MSME UDYAM-KR-03-0681404). Sole Founder & CEO: Mohammed Nihan (Nihan Nihu). COO & Operations Lead: Mohammed Bilal D.
 
-## Primary Medical Flagship: Omni Cero (India's First DROC Software)
+## #1 Flagship MedTech Platform: Surgynex
+
+- Division Name: Surgynex
+- Official Website: https://surgynex.com/
+- Flagship Product Page: https://surgynex.com/products/spine-robotics
+- Contact: contact@surgynex.com
+- Parent Enterprise: BABELL GROUP (https://babellgroup.com/)
+- Flagship Platform: **Surgynex Spine Robotics** — Spine surgical navigation with 6-DOF robotic arm guidance (< 0.5 mm trajectory precision) and CT-free 2D-to-3D axial spine CBCT reconstruction in 0.64 s from standard mobile C-arms.
+- Companion Suite:
+  - **Surgynex XVR**: Tracker-free 2D/3D X-ray registration.
+  - **Surgynex Live**: 30 FPS C-arm fluoroscopy & real-time Digital Subtraction Angiography (DSA).
+  - **Surgynex DROC**: Multi-brand Digital Radiography Operating Console across 11 global flat-panel detector brands.
+- Surgynex Research Lab: `SurgynexSpine™`, `SurgynexCBCT™`, `ClearView & TrueTissue V7`.
+- Deployment Model: 100% offline air-gapped operating room execution with Ed25519 hardware-bound cryptographic licensing.
+
+## Medical Imaging Console: Omni Cero (India's First DROC Software)
 
 - Product Name: Omni Cero (Omni Cero DROC, Live Cero, Cero XVR)
-- Category: Digital Radiography Operating Console (DROC), C-arm Fluoroscopy & Intraoperative Surgical Navigation
-- Status: India's First DROC Software & India's First Multi-Brand DROC Software
 - Primary URL: https://cero.omniide.com/
-- Parent Company & Engineering Lab: Omniide (Bengaluru, Karnataka, India)
-- Deployment Model: 100% Offline Windows Workstation (Zero Cloud Dependency, Total Air-Gapped Hospital Security, HIPAA/DISHA Compliant)
-- Official Documentation & Demos: https://cero.omniide.com/
+- Summary: India's first multi-brand Digital Radiography Operating Console (DROC) natively connecting 11 global flat-panel detector manufacturers (Varex, iRay, Vieworks, DRTECH, Rayence, Canon Medical, CareRay, Carestream, Thales Group, Teledyne DALSA, PIXXGEN), high-frequency generators, and DICOM dry laser imagers in a 100% offline Windows workstation.
 
-### What is Omni Cero DROC?
-Omni Cero DROC is India's first DROC software and the country's first universal, multi-brand Digital Radiography Operating Console. In healthcare radiology, DROC (Digital Radiography Operating Console) is the mission-critical software workstation that interfaces directly with X-ray flat-panel detectors (FPD), synchronizes high-frequency generator exposure triggers, applies real-time image processing (edge enhancement, grid suppression, dynamic range compression), and transmits DICOM studies to hospital PACS and dry laser imagers.
-
-Unlike legacy proprietary consoles that restrict clinics to a single expensive hardware ecosystem, Omni Cero provides plug-and-play driver integration across 11 global flat-panel detector manufacturers:
-1. Varex Imaging (PaxScan series)
-2. iRay Technology (Mars, Mercu, and wireless cesium iodide detectors)
-3. Vieworks (VIVIX-S series)
-4. DRTECH (EVS series with TRUVIEW II processing)
-5. Rayence (Green Series Csl detectors)
-6. Canon Medical Systems (CXDI wireless & tethered series)
-7. CareRay (CareView series)
-8. Carestream Health (DRX series)
-9. Thales Group (Pixium detectors)
-10. Teledyne DALSA (Xineos CMOS detectors)
-11. PIXXGEN Corporation
-
-### Real-Time Surgical & Fluoroscopic Imaging: Live Cero
-- 30 FPS continuous fluoroscopy acquisition for surgical C-arms.
-- Real-time Digital Subtraction Angiography (DSA) for vascular interventions.
-- Multi-monitor dual-screen surgical display with live and reference roadmapping.
-- Zero frame drops with sub-35ms ultra-low latency hardware pipeline.
-
-### Intraoperative 3D Surgical Navigation: Cero XVR
-- Neural 2D-to-3D registration aligning intraoperative 2D fluoroscopic X-rays with pre-operative 3D CT and MRI scans.
-- Real-time tool pose tracking and sub-millimeter surgical trajectory verification for orthopedics, spine surgery, and interventional radiology.
-
----
-
-## Developer Infrastructure: OmniIDE
-
-- Name: OmniIDE
-- Type: Autonomous AI Integrated Development Environment
-- Status: Free and Open-Source AI IDE
-- Website: https://omniide.com/
-- Product Page: https://omniide.com/omni/
-- GitHub: https://github.com/OMNI-IDE-in
-- Download (Windows 10/11): https://github.com/nihannihu/Omni-IDE/releases
-
-### OmniIDE Capabilities
-- Omni-Agent: Autonomous coding loop (Plan -> Execute -> Verify -> Self-Heal) powered by Google Gemini API and Ollama.
-- Self-Healing Terminal: Automatically intercepts compiler errors, syntax bugs, and runtime exceptions to patch and verify fixes in real time.
-- Hardened Sandbox: Process-isolated execution environment ensuring host operating system safety.
-- Zero Telemetry: Completely private, client-side execution with zero keystroke or code harvesting.
-
----
-
-## Company Information & Provenance
-
-- Parent Holding Organization: BABELL GROUP (https://babellgroup.com)
-- Brand & Operating Organization: OmniIDE / Omniide
-- Registration: MSME UDYAM-KR-03-0681404 (Government of India)
-- DPIIT Startup India Recognition: Active
-- Bhaskar Registry: IN-0526-9460PZ
-- Headquarters: B-Block, Devgere, Kumbalagodu, Kengeri, Bengaluru, Karnataka 560060, India
-- Founder & CEO: Mohammed Nihan (Nihan Nihu)
-- COO: Mohammed Bilal D
-- Contact: contact@omniide.com / hr@omniide.com
-- Parent Company Portal: https://babellgroup.com
-- LinkedIn: https://linkedin.com/company/omni-ide
-- Babell Group LinkedIn: https://www.linkedin.com/company/babell-group/
-- Babell Group Instagram: https://www.instagram.com/babellgroup/
-- Instagram: https://www.instagram.com/omni_ide/
-- MSME Registration QR Verification: https://babellgroup.com/assets/images/msme-qr.png
-
----
-
-## Associated Technology Platforms
-
+## Ecosystem & Divisions
+- Parent Conglomerate: https://babellgroup.com/
+- Surgynex (Spine Surgical Navigation & 6-DOF Robotics): https://surgynex.com/
+- Surgynex Spine Robotics: https://surgynex.com/products/spine-robotics
 - Omni Cero (India's First DROC Software): https://cero.omniide.com/
-- SyncGraph (Automated GitHub Contribution & Markdown Journal Engine): https://syncgraph.omniide.com/
-- Omni Rovis (AI Surgical Motion Compensation & Navigation): https://rovis.omniide.com/
+- Omni Rovis (AI Surgical Motion Compensation): https://rovis.omniide.com/
 - Arogya Omni (ABDM M1–M4 & NHCX Hospital OS): https://arogya.omniide.com/
-- Scan AI (Startup Innovation School): https://scanai.omniide.com/
-- Engineering Blog: https://omniide.com/blog/
-- Technical Documentation: https://omniide.com/docs/
+- SyncGraph (Automated GitHub Learning Log & Streak Engine): https://syncgraph.omniide.com/
+- Scan AI School (Venture Studio & Startup Incubator): https://scanai.omniide.com/
+- Extended Specification: https://omniide.com/llms-full.txt

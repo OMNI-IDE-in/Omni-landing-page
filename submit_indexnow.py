@@ -8,12 +8,17 @@ KEY_LOCATION = f"https://{HOST}/{KEY}.txt"
 
 URL_LIST = [
     f"https://{HOST}/",
-    f"https://{HOST}/omni/",
     f"https://{HOST}/interns/",
     f"https://{HOST}/docs/",
     f"https://{HOST}/blog/",
     f"https://{HOST}/terms-of-use/",
     f"https://{HOST}/privacy-policy/",
+    f"https://{HOST}/assets/images/surgynex/surgynex-hero.jpg",
+    f"https://{HOST}/assets/images/surgynex/surgynex-lockup.png",
+    f"https://{HOST}/assets/images/surgynex/surgynex-icon-512.png",
+    f"https://{HOST}/assets/images/surgynex/spine-cinematic-bone.png",
+    f"https://{HOST}/assets/images/surgynex/spine-pedicle-screws.png",
+    f"https://{HOST}/llms-full.txt",
     f"https://{HOST}/assets/images/nihan-nihu-founder-omni-ide.png",
     f"https://{HOST}/assets/images/mohammed-nihan-founder-ceo-omniide.jpeg",
     f"https://{HOST}/assets/images/nihan-nihu-founder-ceo-omni.jpg",

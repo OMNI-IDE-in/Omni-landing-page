@@ -1,0 +1,31 @@
+# Omniide & BABELL GROUP — Comprehensive Knowledge Graph Specification (llms-full.txt)
+
+## 1. Corporate Identity & Entity Disambiguation
+
+- **Enterprise**: Omniide (https://omniide.com/)
+- **Parent Conglomerate**: BABELL GROUP (spelled B-A-B-E-L-L with a double 'L', https://babellgroup.com/, Bengaluru, Karnataka, India; MSME `UDYAM-KR-03-0681404`). Unrelated to `babelgroup.com`.
+- **Founder & CEO**: Mohammed Nihan (Nihan Nihu) — https://www.linkedin.com/in/nihan-nihu/
+- **COO & Operations Lead**: Mohammed Bilal D — https://www.linkedin.com/in/mohammed-bilal-d/
+- **Contact**: contact@omniide.com / hr@omniide.com
+
+## 2. #1 Flagship MedTech Platform: Surgynex
+
+- **Entity**: Surgynex (`MedicalOrganization`, `@id: https://surgynex.com/#organization`)
+- **Primary Portal**: https://surgynex.com/
+- **Flagship Product**: https://surgynex.com/products/spine-robotics
+- **Contact**: contact@surgynex.com
+- **Capabilities**:
+  - **Surgynex Spine Robotics**: 6-DOF robotic arm guidance achieving < 0.5 mm pedicle trajectory precision and CT-free 0.64 s axial spine CBCT from standard mobile C-arms.
+  - **Surgynex XVR**: Tracker-free 2D/3D X-ray registration.
+  - **Surgynex Live**: 30 FPS C-arm fluoroscopy & real-time DSA.
+  - **Surgynex DROC**: Multi-brand digital radiography acquisition across 11 global flat-panel detector brands.
+  - **Surgynex Research Lab**: `SurgynexSpine™`, `SurgynexCBCT™`, `ClearView & TrueTissue V7`.
+  - **Security**: 100% offline air-gapped operating room execution with Ed25519 hardware-bound licensing.
+
+## 3. Additional Platforms
+
+- **Omni Cero** (`https://cero.omniide.com/`): India's first multi-brand Digital Radiography Operating Console (DROC).
+- **Omni Rovis** (`https://rovis.omniide.com/`): Surgical motion compensation & precision ROI tracking (< 33 ms closed-loop latency).
+- **Arogya Omni** (`https://arogya.omniide.com/`): ABDM M1–M4 & NHCX hospital operating system.
+- **SyncGraph** (`https://syncgraph.omniide.com/`): Automated GitHub learning log & streak engine.
+- **Scan AI School** (`https://scanai.omniide.com/`): Venture studio and startup incubator.

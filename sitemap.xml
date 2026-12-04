@@ -2,9 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:ns1="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://omniide.com/</loc>
-    <lastmod>2026-10-17</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/surgynex/surgynex-hero.jpg</ns1:loc>
+      <ns1:title>Surgynex Spine Robotics — BABELL GROUP Flagship MedTech Platform</ns1:title>
+      <ns1:caption>Surgynex 6-DOF Spine Robotic Arm, Navigation Workstation, and Mobile C-Arm Suite engineered in Bengaluru, India</ns1:caption>
+    </ns1:image>
+    <ns1:image>
+      <ns1:loc>https://omniide.com/assets/images/surgynex/spine-pedicle-screws.png</ns1:loc>
+      <ns1:title>SurgynexSpine 6-DOF Pedicle Screw Trajectory Guidance</ns1:title>
+      <ns1:caption>Sub-0.5 mm trajectory precision and 0.64 s CT-free axial spine CBCT by Surgynex</ns1:caption>
+    </ns1:image>
     <ns1:image>
       <ns1:loc>https://omniide.com/assets/images/cero-logo.png</ns1:loc>
       <ns1:title>Omni Cero — India's First DROC Software Logo</ns1:title>
